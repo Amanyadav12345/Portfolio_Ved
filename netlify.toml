@@ -1,0 +1,5 @@
+# Tell browsers to always use HTTPS for this site
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
